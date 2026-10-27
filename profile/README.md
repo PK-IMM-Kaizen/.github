@@ -10,7 +10,7 @@
   </p>
 
   <p>
-    <a href="WEBSITE_URL">
+    <a href="https://www.imm-kaizen.org/">
       <img src="https://img.shields.io/badge/Website%20Resmi-CC1021?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website Resmi"/>
     </a>
     <a href="INSTAGRAM_URL">
@@ -201,13 +201,13 @@ telah ditetapkan.
 
 <br>
 
-<a href="WEBSITE_URL">
+<a href="https://www.imm-kaizen.org/">
   <img src="https://img.shields.io/badge/Website-CC1021?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
 </a>
-<a href="INSTAGRAM_URL">
+<a href="https://www.instagram.com/imm_kaizen/">
   <img src="https://img.shields.io/badge/Instagram-CC1021?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
-<a href="EMAIL_URL">
+<a href="pkimmkaizen.0@gmail.com">
   <img src="https://img.shields.io/badge/Email-CC1021?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
